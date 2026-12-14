@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@import "@fontsource-variable/cairo";
+
+@theme {
+  --font-sans: "Cairo Variable", "Cairo", system-ui, sans-serif;
+  --color-paper: #faf9f6;
+  --color-navy: #1e3a5f;
+  --color-navy-dark: #152b49;
+  --color-mist: #eaf1f8;
+  --color-mist-dark: #d5e3f1;
+  --color-ink: #1b2430;
+  --color-muted: #5d6b7c;
+  --color-line: #e3e0d8;
+}
+
+html { direction: rtl; }
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+:focus-visible { outline: 3px solid #7aa7d6; outline-offset: 2px; }
